@@ -1,7 +1,6 @@
-# Multi-target conformal prediction
+# Transductively Standardized Conformal Prediction
 
-A standalone Python package for conformal prediction regions with multiple
-targets. The import name is `utility`.
+A standalone Python package for transductively standardized conformal prediction method described in the following paper: \url{https://arxiv.org/abs/2512.15383}.
 
 ## Installation
 
