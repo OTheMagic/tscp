@@ -1,0 +1,8 @@
+global-exclude *
+include pyproject.toml MANIFEST.in README.md
+include utility/*.py utility/README.md
+include utility/methods/*.py utility/methods/README.md
+include utility/experiments/*.py utility/experiments/README.md
+include tests/*.py
+global-exclude *.py[cod]
+global-exclude __pycache__
