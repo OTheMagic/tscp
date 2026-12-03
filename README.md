@@ -1,6 +1,6 @@
-# Transductively Standardized Conformal Prediction
+# Transductively Standardized Conformal Prediction (TSCP)
 
-A standalone Python package for transductively standardized conformal prediction method described in the following paper: \url{https://arxiv.org/abs/2512.15383}.
+A standalone Python package for transductively standardized conformal prediction method and methods used for comparisons in the [`Interpretable Multivariate Conformal Prediction with Fast Transductive Standardization`](\url{https://arxiv.org/abs/2512.15383}).
 
 ## Installation
 
