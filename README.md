@@ -49,6 +49,3 @@ load datasets, train models, or run experiments.
 python -m pip install ".[test]"
 python -m pytest
 ```
-
-Tests use synthetic fixtures and temporary files. They require no downloaded
-datasets or external study files.
